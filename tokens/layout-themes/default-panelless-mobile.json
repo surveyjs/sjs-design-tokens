@@ -1983,7 +1983,7 @@
           "$type": "borderRadius"
         },
         "ranking": {
-          "$value": "{sjs2.radius.round}",
+          "$value": "{sjs2.radius.form}",
           "$type": "borderRadius"
         },
         "boolean": {
