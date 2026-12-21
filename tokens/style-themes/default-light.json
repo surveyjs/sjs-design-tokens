@@ -4493,7 +4493,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4514,7 +4514,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4535,7 +4535,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4558,7 +4558,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4579,7 +4579,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4600,7 +4600,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4623,7 +4623,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4644,7 +4644,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4665,7 +4665,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4688,7 +4688,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4709,7 +4709,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4730,7 +4730,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4753,7 +4753,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4774,7 +4774,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4795,7 +4795,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4818,7 +4818,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4839,7 +4839,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4860,7 +4860,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4883,7 +4883,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4904,7 +4904,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4925,7 +4925,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4948,7 +4948,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4969,7 +4969,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -4990,7 +4990,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5015,7 +5015,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5036,7 +5036,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5057,7 +5057,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5080,7 +5080,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5101,7 +5101,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5122,7 +5122,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5145,7 +5145,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5166,7 +5166,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5187,7 +5187,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5210,7 +5210,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5231,7 +5231,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5252,7 +5252,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5275,7 +5275,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5296,7 +5296,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5317,7 +5317,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5340,7 +5340,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5361,7 +5361,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5382,7 +5382,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5405,7 +5405,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5426,7 +5426,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5447,7 +5447,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5470,7 +5470,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5491,7 +5491,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5512,7 +5512,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5537,7 +5537,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5558,7 +5558,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5579,7 +5579,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5602,7 +5602,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5623,7 +5623,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5644,7 +5644,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5667,7 +5667,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5688,7 +5688,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5709,7 +5709,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5732,7 +5732,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5753,7 +5753,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5774,7 +5774,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5797,7 +5797,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5818,7 +5818,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5839,7 +5839,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5862,7 +5862,7 @@
                     "blur": "{sjs2.border-blur.trigger.default}",
                     "spread": "{sjs2.border-spread.trigger.default}",
                     "color": "{sjs2.color.utility.shadow.trigger.default}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5883,7 +5883,7 @@
                     "blur": "{sjs2.border-blur.trigger.hovered}",
                     "spread": "{sjs2.border-spread.trigger.hovered}",
                     "color": "{sjs2.color.utility.shadow.trigger.hovered}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
@@ -5904,7 +5904,7 @@
                     "blur": "{sjs2.border-blur.trigger.disabled}",
                     "spread": "{sjs2.border-spread.trigger.disabled}",
                     "color": "{sjs2.color.utility.shadow.trigger.disabled}",
-                    "type": "dropShadow"
+                    "type": "innerShadow"
                   },
                   {
                     "offsetX": "0",
