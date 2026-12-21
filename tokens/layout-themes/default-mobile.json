@@ -2052,6 +2052,10 @@
           "$value": "{sjs2.radius.form}",
           "$type": "borderRadius",
           "$description": "Stepper (progress indicator divided into separated steps) radius."
+        },
+        "shortcut-key": {
+          "$value": "{sjs2.radius.x050}",
+          "$type": "borderRadius"
         }
       }
     },

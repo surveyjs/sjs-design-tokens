@@ -3650,6 +3650,20 @@
               "$type": "color"
             }
           }
+        },
+        "shortcut-key": {
+          "bg": {
+            "$value": "{sjs2.color.bg.basic.primary}",
+            "$type": "color"
+          },
+          "border": {
+            "$value": "{sjs2.color.border.basic.secondary}",
+            "$type": "color"
+          },
+          "text": {
+            "$value": "{sjs2.color.fg.basic.primary}",
+            "$type": "color"
+          }
         }
       }
     },
@@ -3673,6 +3687,14 @@
       "hidden": {
         "$value": "{sjs2.opacity.x000}",
         "$type": "opacity"
+      },
+      "component": {
+        "shortcut-key": {
+          "disabled": {
+            "$value": "{sjs2.opacity.disabled}",
+            "$type": "opacity"
+          }
+        }
       }
     },
     "border-width": {
