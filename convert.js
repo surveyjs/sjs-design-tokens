@@ -252,25 +252,28 @@ function resolveTokenReference(tokenPath) {
 }
 
 // Function for processing rgba values with CSS variables
+// Emits rgb(from ...), not rgba(from ...): Safari 16.4-17.6 (iOS 17) accepts relative
+// color syntax only in rgb() and drops rgba(from ...) tokens (survey-library#12570).
+// Modern browsers treat rgba() as an alias of rgb(), so the output renders the same.
 function processRgbaValue(value) {
   // Process rgba values like "rgba( {sjs2.palette.gray.999}, {sjs2.opacity.x015} )"
   let processedValue = value.replace(/rgba\s*\(\s*\{([^}]+)\}\s*,\s*\{([^}]+)\}\s*\)/g, (match, colorToken, opacityToken) => {
     const colorVar = `var(--${colorToken.replace(/\./g, '-').toLowerCase()})`;
     const opacityVar = `var(--${opacityToken.replace(/\./g, '-').toLowerCase()})`;
-    return `rgba(from ${colorVar} r g b / ${opacityVar})`;
+    return `rgb(from ${colorVar} r g b / ${opacityVar})`;
   });
   
   // Process rgba values like "rgba( #19B394, {sjs2.opacity.x010} )"
   processedValue = processedValue.replace(/rgba\s*\(\s*([^,]+)\s*,\s*\{([^}]+)\}\s*\)/g, (match, color, opacityToken) => {
     const opacityVar = `var(--${opacityToken.replace(/\./g, '-').toLowerCase()})`;
-    return `rgba(from ${color} r g b / ${opacityVar})`;
+    return `rgb(from ${color} r g b / ${opacityVar})`;
   });
   
   // Process rgba values like "rgba({sjs2.palette.gray.900}, {sjs2.opacity.x040})"
   processedValue = processedValue.replace(/rgba\s*\(\s*\{([^}]+)\}\s*,\s*\{([^}]+)\}\s*\)/g, (match, colorToken, opacityToken) => {
     const colorVar = `var(--${colorToken.replace(/\./g, '-').toLowerCase()})`;
     const opacityVar = `var(--${opacityToken.replace(/\./g, '-').toLowerCase()})`;
-    return `rgba(from ${colorVar} r g b / ${opacityVar})`;
+    return `rgb(from ${colorVar} r g b / ${opacityVar})`;
   });
   
   return processedValue;
